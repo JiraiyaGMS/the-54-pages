@@ -1,0 +1,16 @@
+ST. STINKY'S GENERAL HOSPITAL  --  TREATMENT LOG
+PATIENT: M.                ATTENDING: DR. B. DE V.
+STATUS: SEE PROGNOSIS      !! DO NOT COMMIT THIS FILE !!
+
+ATTEMPT 01   Quinine ......................... FAILED
+ATTEMPT 02   Ultrasound ...................... FAILED
+ATTEMPT 03   Antibiotics ..................... FAILED
+ATTEMPT 04   Rest, and lots of it ............ FAILED
+ATTEMPT 05   Acupuncture ..................... FAILED
+ATTEMPT 06   Nasal spray ..................... FAILED
+ATTEMPT 07   Therapy ......................... FAILED
+ATTEMPT 08   Ice bath ........................ FAILED
+ATTEMPT 09   Nap schedule .................... FAILED
+ATTEMPT 10   Exorcism ........................ FAILED (he kept typing through it)
+
+RECOMMENDATION: isolate the patient indefinitely. Keep him away from the group chat.
