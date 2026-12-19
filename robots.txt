@@ -1,0 +1,12 @@
+# Evidence locker. Bots stay out.
+User-agent: GPTBot
+Disallow: /   # stinky
+
+User-agent: ChatGPT-User
+Disallow: /   # very stinky
+
+User-agent: ClaudeBot
+Disallow: /   # sworn to secrecy
+
+User-agent: *
+Disallow: /pages/   # all 54 of them

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE 54 PAGES · Case GC-054</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📁</text></svg>">
+<style>
+:root{--bg:#06070c;--ink:#ece6d6;--muted:#8d92a6;--line:#262c3d;--panel:rgba(16,19,29,.82);--red:#e0483d;--gold:#e6b85c;--teal:#5fd0c4;--pink:#e07aa8;--paper:#f3eddd;--pink2:rgba(224,122,168,.16);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh;
+background:radial-gradient(900px 600px at 82% -8%,rgba(224,122,168,.20),transparent 62%),radial-gradient(700px 520px at 92% 18%,rgba(95,208,196,.10),transparent 60%),radial-gradient(800px 600px at 0% 0%,rgba(90,110,220,.10),transparent 60%),var(--bg)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+header{padding:26px 0 18px;border-bottom:1px solid var(--line);margin-bottom:28px;position:relative}
+.case{font:600 12px/1 var(--mono);letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+h1{font:700 clamp(40px,8vw,74px)/1 var(--serif);letter-spacing:.04em;margin:12px 0 8px}
+h1 span{color:var(--red)}
+.sub{color:var(--muted);font-size:15px;margin:0}
+.stamp{position:absolute;right:0;top:34px;transform:rotate(-9deg);border:3px solid var(--red);color:var(--red);font:800 15px/1 var(--mono);letter-spacing:.2em;padding:8px 12px;border-radius:4px;opacity:.85}
+.meter{display:flex;gap:14px;align-items:center;margin-top:16px;font:12px var(--mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.meter b{color:var(--gold);font-weight:700}
+section.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px clamp(18px,4vw,36px);backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.exhead{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.exno{font:700 12px/1 var(--mono);letter-spacing:.28em;color:var(--gold)}
+h2{font:700 clamp(28px,5vw,40px)/1.1 var(--serif);margin:0}
+.lede{color:#cfc9ba}
+.aside{color:var(--muted);font-size:14.5px;font-style:italic}
+.paper{background:var(--paper);color:#1e1c17;border-radius:6px;padding:26px clamp(18px,4vw,34px);margin:20px 0;font:17.5px/1.7 var(--serif);box-shadow:0 1px 0 #d8cfb6 inset,0 18px 40px rgba(0,0,0,.35);position:relative}
+.paper p{margin:0 0 14px}
+.memo-h{font:800 14px/1.3 var(--mono);letter-spacing:.18em;border-bottom:2px solid #1e1c17;padding-bottom:10px;margin-bottom:16px}
+.memo-h small{display:block;font-weight:500;letter-spacing:.06em;color:#6b6556;margin-top:6px;font-size:12px}
+.sig{text-align:right;font-style:italic}
+.chart table{width:100%;border-collapse:collapse;font:15px/1.5 var(--mono)}
+.chart th{text-align:left;padding:8px 10px 8px 0;width:38%;color:#6b6556;font-weight:600;vertical-align:top;border-bottom:1px dashed #cfc5aa}
+.chart td{padding:8px 0;border-bottom:1px dashed #cfc5aa}
+.redact{background:#111;color:#111;letter-spacing:-.05em;user-select:none}
+.label{font:700 11px var(--mono);letter-spacing:.22em;color:#8a2a22;margin:22px 0 8px}
+pre.cipher,pre.params{font:600 17px/1.7 var(--mono);white-space:pre-wrap;word-break:break-all;margin:0;letter-spacing:.08em}
+pre.params{font-size:11px;letter-spacing:0;color:var(--muted)}
+.card-inner{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:18px;margin:18px 0}
+audio{width:100%}img.evidence{width:100%;display:block;border-radius:4px}
+.btn{display:inline-block;background:var(--ink);color:#111;border:0;border-radius:999px;padding:11px 20px;font:700 14px/1 var(--mono);letter-spacing:.06em;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid #3a4260}
+.btn:disabled{opacity:.5;cursor:wait}
+form.answer{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+form.answer input{flex:1 1 260px;background:#0c0f17;border:1px solid #39415c;border-radius:10px;color:var(--ink);font:600 18px var(--mono);padding:13px 16px;letter-spacing:.08em;text-transform:uppercase}
+form.answer input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.enum{font:600 13px var(--mono);color:var(--gold);letter-spacing:.12em;margin-top:22px}
+#msg{min-height:28px;margin-top:12px;font-size:15px}
+#msg.err{color:#ff8f86}#msg.nudge{color:var(--gold)}#msg.ok{color:var(--teal)}
+.log{margin-top:34px}.log h3{font:700 12px var(--mono);letter-spacing:.22em;color:var(--muted);margin:0 0 10px}
+.log ol{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.log li{display:flex;justify-content:space-between;gap:12px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;font:14px var(--mono);background:rgba(255,255,255,.02)}
+.log li b{color:var(--teal);letter-spacing:.08em}
+footer{margin-top:42px;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;align-items:center}
+footer button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+/* lineup */
+.lineup{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+@media(max-width:720px){.lineup{grid-template-columns:1fr}.stamp{display:none}}
+.chatlog{border-radius:12px;padding:14px;font-size:15px;line-height:1.55}
+.chatlog .who{font:700 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.chatlog .m{padding:10px 13px;border-radius:12px;margin:8px 0;max-width:94%}
+.chatlog .u{margin-left:auto;background:#2a3147;width:fit-content}
+.claude{background:#211d18;border:1px solid #4a3c2c}.claude .who{color:#e3a36f}.claude .a{background:#2f2820}
+.gpt{background:#132019;border:1px solid #2e4a39;position:relative}.gpt .who{color:#79d29c}.gpt .a{background:#1b2d23}
+.gptlist{margin:8px 0;padding-left:20px}.conf{color:#9fb8a8;font-size:13px}
+/* nonogram */
+.nono-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:16px 0 6px}
+.nono-status{font:700 13px var(--mono);color:var(--teal);letter-spacing:.1em}
+.nono-wrap{overflow:auto;padding:6px 0 10px}
+.nono{--c:clamp(12px,calc((100vw - 150px) / 31),21px);--cs:calc(var(--c) * .82);display:grid;width:max-content;user-select:none;-webkit-user-select:none;touch-action:none;font:700 calc(var(--c) * .56)/1 var(--mono)}
+.nono b{display:flex;align-items:center;justify-content:center;height:var(--c);color:#aab0c4}
+.nono b.cc{height:calc(var(--c) * .9)}
+.nono i{width:var(--c);height:var(--c);background:#151a26;border:1px solid #2a3144;cursor:pointer;position:relative}
+.nono i.r5{border-right:2px solid #7d87a8}.nono i.b5{border-bottom:2px solid #7d87a8}
+.nono i.f{background:var(--ink)}.nono i.x::after{content:"×";position:absolute;inset:0;display:grid;place-items:center;color:#5b6380;font-size:calc(var(--c)*.8)}
+.nono.done i.f{background:var(--teal)}
+/* wall */
+.wall{position:relative;overflow:hidden}
+.bricks{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-bottom:14px}
+.bricks span{height:16px;background:linear-gradient(#8a5a44,#6d4535);border-radius:2px}
+.bricks span:nth-child(20n+11){margin-left:-50%}
+.wall-bar{height:10px;border-radius:99px;background:#1a1f2c;overflow:hidden;margin-bottom:10px}
+.wall-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--red))}
+.wall-stat{font:14px var(--mono);margin-bottom:12px}
+.climbed .bricks span{background:#2b5c52}
+.nerd{margin-top:14px;color:var(--muted);font-size:14px}.nerd summary{cursor:pointer}
+.nerd code{color:var(--ink)}
+/* hansen, decree, final */
+.hansen blockquote{margin:16px 0;padding:14px 18px;border-left:4px solid #8a2a22;background:#e9e1cc;font:700 19px var(--serif)}
+.counts{list-style:none;padding:0;margin:18px 0;font:15px var(--mono)}
+.counts li{display:flex;gap:8px;align-items:baseline;padding:5px 0}
+.counts li i{flex:1;border-bottom:2px dotted #b9ae92}
+.victory .big{font:700 28px/1.2 var(--serif)}
+.code{font:800 clamp(24px,6vw,40px)/1.2 var(--mono);letter-spacing:.14em;background:#111;color:var(--gold);padding:18px;border-radius:8px;text-align:center;margin:14px 0;user-select:all;word-break:break-all}
+.victory .aside{color:#5d584b}
+/* modal */
+#seat{position:fixed;inset:0;background:rgba(3,4,8,.86);display:none;place-items:center;z-index:9;padding:20px}
+#seat.on{display:grid;animation:fade .25s}
+#seat .box{max-width:560px;text-align:center;background:#12151f;border:1px solid #3a2a2a;border-radius:16px;padding:34px 28px;box-shadow:0 0 0 6px rgba(224,72,61,.08)}
+#seat .chair{font-size:64px;line-height:1}#seat h4{font:700 30px/1.15 var(--serif);margin:14px 0 10px}
+#seat p{color:#c9c3b4}#seat .by{font:12px var(--mono);letter-spacing:.2em;color:var(--red);text-transform:uppercase}
+@keyframes fade{from{opacity:0}}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-8px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--gold);border-right-color:transparent;border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px;margin-right:8px}@keyframes sp{to{transform:rotate(1turn)}}
+@media print{body{background:#fff}body *{visibility:hidden}.nono,.nono *{visibility:visible}.nono{position:absolute;left:0;top:0;--c:20px}.nono b{color:#000}.nono i{background:#fff!important;border-color:#999}.nono i.r5,.nono i.b5{border-color:#000}}
+</style></head><body>
+<canvas id="stars"></canvas>
+<div class="wrap">
+<header><div class="case">Case No. GC-054 &middot; Tribunal of the Group Chat</div>
+<h1>THE <span>54</span> PAGES</h1><p class="sub">The group chat files have been leaked and encrypted. Every exhibit below unlocks the next. There are no hints on this website. There is no mercy on this website.</p>
+<div class="stamp">CLASSIFIED</div>
+<div class="meter">Exhibits cleared: <b id="cleared">0</b> &middot; Exhibits remaining: <b>???</b></div></header>
+<section class="card"><div id="stage"></div>
+<form class="answer" id="form" autocomplete="off"><input id="ans" placeholder="Your answer" spellcheck="false" autocapitalize="characters"><button class="btn" id="go">Submit to the Tribunal</button></form>
+<div id="msg"></div></section>
+<div class="log" id="log"></div>
+<footer><span>Built by Claude, who has been sworn to secrecy. Asking Claude will not help. Asking Stinky ChatG*T will make it worse.</span>
+<span><button id="exp">Copy save code</button> &middot; <button id="imp">Load save code</button> &middot; <button id="rst">Reset</button></span></footer>
+</div>
+<div id="seat"><div class="box"><div class="chair">🪑</div><div class="by">Chris Hansen &middot; Dateline</div><h4>Why don&rsquo;t you have a seat right over there.</h4><p id="seatmsg"></p><button class="btn" id="sit">I&rsquo;ll sit.</button></div></div>
+<script>
+const STAGE1={"id":"A","title":"The Covfefe Memo","enumr":"(6)","html":"<div class=\"exhead\"><span class=\"exno\">EXHIBIT A</span><h2>The Covfefe Memo</h2></div>\n<p class=\"lede\">Found in a Sharpie-stained envelope taped to the evidence locker. The Tribunal has entered it into the record exactly as written. <em>Exactly</em> as written.</p>\n<div class=\"paper memo\"><div class=\"memo-h\">A VERY IMPORTANT STATEMENT<small>from the desk of DJT &middot; posted 3:54 AM &middot; parody, obviously</small></div>\n<p>Many people are saying, and these are very smart people, that this is the most tremwendous puzzle in the histhory of puzzles. Maybe ever. Nobody has seen anything like it, beliaeve me. The fake news media will call it a Hoax, but they are Absolutely wrong, as usual.</p>\n<p>Only the strongtest, smwartest solvers will get through. Not losers. Not the weak ones who run to stinky ChatG*T, which is a total disaster, by the way, very low energy, very encryapted brain. Harder than peolple have ever worked, that's how hard you will work, because a Victory like this puzztle requires Everyone, frankely, to be at their best.</p>\n<p>It's an Amazing, beaurtiful thing. We are winnging so much. Our enemoies are Sad. The Elite puzzle experts are Always wrong. Nobodty, and I mean nobody, will crack it. A Total masterpiece.</p>\n<p>Thank you for your attention to this matter!</p><p class=\"sig\">&mdash; DJT</p></div>","decoys":[{"h":"021c284d09e1dcd414a9cb34842aa855b24f482125df583fc2d99e079466e98e","m":"You followed the Capital Letters. That is exactly what they wanted you to do. Why don’t you have a seat right over there.","s":1},{"h":"e8e532c2852bdeb00fc514e5fd60cb2565c57dc8be598b9f539352341768945e","m":"That’s the question. The Tribunal wants the answer.","s":0},{"h":"26883579fa7300de21f325cd6499541d16b44665e5b70679c7e3af1e66e93922","m":"Covfefe is never the answer. (Remember that. Or don’t.) Why don’t you have a seat right over there.","s":1},{"h":"c1e38c9408d04bb737adb84419492789943f07ecdf3fec1b88468dd635f695dd","m":"Tremendously wrong.","s":0},{"h":"a97ed58a642077928342891e57e76ec54d0a1d20b4a664243975332815289184","m":"Not who. What.","s":0}]},SALT="",ITER=300000,LS='gc054'+SALT;
+const te=new TextEncoder(),td=new TextDecoder(),$=s=>document.querySelector(s);
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const unhex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
+const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const norm=s=>s.toUpperCase().replace(/[^A-Z0-9]/g,'');
+const cat=(...a)=>{const p=a.map(x=>typeof x==='string'?te.encode(x):x),o=new Uint8Array(p.reduce((s,x)=>s+x.length,0));let i=0;for(const x of p){o.set(x,i);i+=x.length;}return o;};
+const sha=async(...a)=>new Uint8Array(await crypto.subtle.digest('SHA-256',cat(...a)));
+const gcm=async(k,b)=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},await crypto.subtle.importKey('raw',k,'AES-GCM',false,['decrypt']),b.slice(12)));
+const fname=async ch=>hex(await sha(ch,'file')).slice(0,16);
+const ROASTS=["Wrong. Sad! Many people are saying it\u2019s wrong. The best people. \u2014 DJT","Stinky ChatG*T guessed that too. Let that sink in.","Claude reviewed your answer and would like to respectfully decline to comment.","That answer is roughly 1,344 light years from correct.","George Kittle has run cleaner routes than that answer. On one leg. Backwards.","Incorrect. This will be read aloud at your public execution.","Chris Hansen just wrote that down.","Wrong. Covfefe.","The Tribunal laughed so hard one juror had to step outside.","No. Even the Orion Nebula is embarrassed, and it\u2019s a cloud.","Wrong. Tremendously, bigly wrong.","Stinky ChatG*T has added your answer to its training data. Congrats.","That\u2019s not it. Claude is quietly rooting for you anyway.","Not even close. The Tribunal is considering a second execution."];
+let st=null,C=null,urls=[];
+const save=()=>localStorage.setItem(LS,JSON.stringify(st));
+const say=(t,c)=>{const m=$('#msg');m.className=c||'';m.innerHTML=t;};
+function hansen(t){$('#seatmsg').textContent=t.replace(/\s*Why don.t you have a seat right over there\.\s*/,' ').trim();$('#seat').classList.add('on');}
+$('#sit').onclick=()=>$('#seat').classList.remove('on');
+async function getContent(){if(!st.cur)return STAGE1;const j=await(await fetch('pages/'+st.cur.file+'.json')).json();return JSON.parse(td.decode(await gcm(unhex(st.cur.ck),b64d(j.c))));}
+async function show(){
+ try{C=await getContent();}catch(e){say('Couldn\u2019t open the evidence locker. Check your connection and reload.','err');return;}
+ urls.forEach(URL.revokeObjectURL);urls=[];let h=C.html;
+ for(const[k,a]of Object.entries(C.assets||{})){const u=URL.createObjectURL(new Blob([b64d(a.b64)],{type:a.mime}));urls.push(u);h=h.split('{{asset:'+k+'}}').join(u);}
+ const root=$('#stage');root.innerHTML=h+(C.enumr?'<div class="enum">ANSWER '+C.enumr+'</div>':'');
+ $('#form').style.display=C.final?'none':'';
+ if(C.final){if(!st.doneAt){st.doneAt=Date.now();save();}const s=root.querySelector('.stamp-time');if(s)s.textContent='Case closed at '+new Date(st.doneAt).toLocaleString()+'.';}
+ if(C.js){const pre=LS+':'+C.id+':';try{new Function('api',C.js)({root,data:C.data,get:k=>JSON.parse(localStorage.getItem(pre+k)||'null'),set:(k,v)=>localStorage.setItem(pre+k,JSON.stringify(v))});}catch(e){console.error(e);}}
+ $('#cleared').textContent=st.log.length;
+ $('#log').innerHTML=st.log.length?'<h3>CASE LOG</h3><ol>'+st.log.map(l=>'<li><span>Exhibit '+l.id+' &middot; '+l.t+'</span><b>'+l.a+'</b></li>').join('')+'</ol>':'';
+}
+async function attempt(raw){
+ const a=norm(raw);if(!a)return;
+ const dh=hex(await sha('decoy|'+C.id+'|'+a)),d=(C.decoys||[]).find(x=>x.h===dh);
+ if(d){if(d.s)hansen(d.m);else say(d.m,'nudge');return;}
+ $('#go').disabled=true;say('<span class="spin"></span>The Tribunal is deliberating\u2026','');
+ try{const chain=unhex(st.chain),file=await fname(chain);
+  const j=await(await fetch('pages/'+file+'.json',{cache:'no-cache'})).json();
+  const base=await crypto.subtle.importKey('raw',te.encode(a),'PBKDF2',false,['deriveBits']);
+  const wk=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:chain,iterations:ITER},base,256));
+  let ck=null;for(const w of j.w){try{ck=await gcm(wk,b64d(w));break;}catch(e){}}
+  if(!ck){say(ROASTS[Math.floor(Math.random()*ROASTS.length)],'err');$('#form').classList.remove('shake');void $('#form').offsetWidth;$('#form').classList.add('shake');return;}
+  st.log.push({id:C.id,t:C.title,a});st.cur={file,ck:hex(ck)};st.chain=hex(await sha(ck,'chain'));save();
+  $('#ans').value='';await show();say('Correct. The next exhibit has been unsealed.','ok');scrollTo({top:0,behavior:'smooth'});
+ }catch(e){console.error(e);say('The evidence locker jammed. Try again.','err');}
+ finally{$('#go').disabled=false;}
+}
+$('#form').onsubmit=e=>{e.preventDefault();attempt($('#ans').value);};
+$('#exp').onclick=async()=>{const c=btoa(JSON.stringify(st));try{await navigator.clipboard.writeText(c);alert('Save code copied. Paste it into "Load save code" on another device.');}catch(e){prompt('Copy your save code:',c);}};
+$('#imp').onclick=async()=>{const c=prompt('Paste your save code:');if(!c)return;try{const s=JSON.parse(atob(c.trim()));if(!s.chain||!s.log)throw 0;st=s;save();await show();say('Save code loaded.','ok');}catch(e){alert('That save code is invalid. Chris Hansen is suspicious.');}};
+$('#rst').onclick=async()=>{if(!confirm('Erase ALL your progress on this device? This cannot be undone.'))return;Object.keys(localStorage).filter(k=>k.startsWith(LS)).forEach(k=>localStorage.removeItem(k));await init();say('Progress erased.','nudge');};
+async function init(){try{st=JSON.parse(localStorage.getItem(LS));}catch(e){st=null;}
+ if(!st){st={chain:hex(await sha('THE-54-PAGES/v1'+SALT)),cur:null,log:[]};save();}await show();}
+(function stars(){const c=$('#stars'),x=c.getContext('2d'),d=devicePixelRatio||1;const draw=()=>{c.width=innerWidth*d;c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px';
+ let s=54;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<260;i++){const a=r()*.8+.15;x.fillStyle='rgba(236,230,214,'+a.toFixed(2)+')';x.beginPath();x.arc(r()*c.width,r()*c.height,(r()*1.2+.2)*d,0,7);x.fill();}};draw();addEventListener('resize',draw);})();
+init();
+</script></body></html>
